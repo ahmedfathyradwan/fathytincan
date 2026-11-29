@@ -33,5 +33,5 @@
    npm run dev
    ```
 
-3. افتح الرابط التالي في المتصفح:
-   [http://localhost:3000](http://localhost:3000)
+3. افتح الموقع المنشور: [https://fathytincan.vercel.app](https://fathytincan.vercel.app).
+   للتشغيل المحلي أثناء التطوير، افتح [http://localhost:3000](http://localhost:3000).
