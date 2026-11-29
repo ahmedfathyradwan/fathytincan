@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "mongo:test": "node scripts/initMongo.js",
-    "mongo:migrate": "node scripts/migrateToMongo.js"
+    "mongo:migrate": "node scripts/migrateToMongo.js",
+    "mongo:seed": "node scripts/seedOrders.js"
   },
   "dependencies": {
     "lucide-react": "^1.18.0",
